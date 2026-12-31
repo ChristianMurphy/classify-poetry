@@ -64,6 +64,19 @@ limerick(sampleText); // => true or false
 
 <https://en.wikipedia.org/wiki/Limerick_(poetry)>
 
+#### Monorhyme
+
+Checks whether at least two lines all rhyme from the last stressed vowel
+onward. Returns `false` if a line ending is missing from the pronunciation
+dictionary.
+
+```js
+import { monorhyme } from "classify-poetry";
+monorhyme("The lamps burn bright.\nThe birds take flight!\nWe walk at night."); // true
+```
+
+<https://en.wikipedia.org/wiki/Monorhyme>
+
 #### Quatrain
 
 ```js
